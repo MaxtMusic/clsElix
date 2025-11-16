@@ -1,0 +1,130 @@
+Campeones
+- Principito. valor de la carta 3 valor de la habilidad 3
+- Duendenstein. valor de la carta 5 valor de la habilidad 2
+- Caballero dorado. valor de la carta 4 valor de la habilidad 1
+- Rey Esqueleto. valor de la carta 4 valor de la habilidad 2
+- Gran minero. valor de la carta 4 valor de la habilidad 1
+- Reina Arquera. valor de la carta 5 valor de la habilidad 1
+- Monje. valor de la carta 5 valor de la habilidad 1
+- Bandida Líder. valor de la carta 6 valor de la habilidad 1 
+
+Legendaria
+- Tronco. valor de la carta 2
+- Minero. valor de la carta 3
+- Princesa. valor de la carta 3
+- Mago de hielo. valor de la carta 3
+- Fantasma Real. valor de la carta 3
+- Bandida. valor de la carta 3
+- Pescador. valor de la carta 3
+- Mago Eléctrico. valor de la carta 4
+- Dragon Infernal. valor de la carta 4
+- Fenix. valor de la carta 4
+- Arquero mágico. valor de la carta 4
+- Leñador. valor de la carta 4
+- Bruja Nocturna. valor de la carta 4
+- Bruja Madre. valor de la carta 4
+- Montacarnera. valor de la carta 5
+- Cementerio. valor de la carta 5
+- Maquina Duende. valor de la carta 5
+- Chispitas. valor de la carta 6
+- Emperatriz Espiritual. valor de la carta 6
+- Mega Caballero. valor de la carta 7
+- Sabueso de Lava. valor de la carta 7
+
+Épica
+- Espejo. valor de la carta (Ultima Carta tirada +1)
+- Barril de Bárbaro. valor de la carta 2
+- Rompe Muros. valor de la carta 2
+- Maldición Duende. valor de la carta 2
+- Furia. valor de la carta 2
+- Barril de Duendes. valor de la carta 3
+- Guardias. valor de la carta 3
+- Ejercito de Esqueletos. valor de la carta 3
+- Enredadera. valor de la carta 3
+- Clon. valor de la carta 3
+- Tornado. valor de la carta 3
+- Vacío. valor de la carta 3
+- Bebe Dragon. valor de la carta 4
+- Príncipe Oscuro. valor de la carta 4
+- Hielo. valor de la carta 4
+- Veneno. valor de la carta 4
+- Gigante Rúnica. valor de la carta 4
+- Cazador. valor de la carta 4
+- Excavadora de Duendes. valor de la carta 4
+- Bruja. valor de la carta 5
+- Globo Bombástico. valor de la carta 5
+- Principe. valor de la carta 5
+- Dragon Eléctrico. valor de la carta 4
+- Lanzarocas. valor de la carta 5
+- Verdugo. valor de la carta 5
+- Cañón con Rueda. valor de la carta 5
+- Esqueleto Gigante. valor de la carta 6
+- Rayo. valor de la carta 6
+- Duende Gigante. valor de la carta 6
+- Ballestea. valor de la carta 6
+- Peka. valor de la carta 7
+-Gigante Eléctrico. valor de la carta 7
+-Golem. valor de la carta 8
+
+Especial
+- Espiritu Sanador. valor de la carta 1
+- Golem de Hielo. valor de la carta 2
+- Arbusto Sospechoso. valor de la carta 2
+- Lapida. valor de la carta 3
+- Megaesbirro. valor de la carta 3
+- Duende Lanzadardos. valor de la carta 3
+- Terremoto. valor de la carta 3
+- Golem de Elixir. valor de la carta 3
+- Bola de Fuego. valor de la carta 4
+- Mini Peka. valor de la carta 4
+- Mosquetera. valor de la carta 4
+- Jaula del Forzudo. valor de la carta 4
+- Choza de Duendes. valor de la carta 4
+- Valquiria. valor de la carta 4
+- Ariete de Batalla. valor de la carta 4
+- Torre Bombardera. valor de la carta 4
+- Maquina Voladora. valor de la carta 4
+- Montapuercos. valor de la carta 4
+- Curandera Guerrera. valor de la carta 4
+- Horno. valor de la carta 4
+- Electrocutadores. valor de la carta 4
+- Demoledor Duende. valor de la carta 4
+- Gigante. valor de la carta 5
+- Torre Infernal. valor de la carta 4
+- Mago. valor de la carta 5
+- Puercos Reales. valor de la carta 5
+- Cohete. valor de la carta 6
+- Choza de Barbaros. valor de la carta 6
+- Recolector de elixir. valor de la carta 6
+- Trio De mosqueteras. valor de la carta 9
+
+Comun
+- Esqueletos. valor de la carta 1
+- Espiritu Eléctrico. valor de la carta 1
+- espíritu de Fuego. valor de la carta 1
+- Espiritu de hielo. valor de la carta 1
+- Duendes. valor de la carta 2
+- Duendes con Lanza. valor de la carta 2
+- Bombardero. valor de la carta 2
+- Murciélagos. valor de la carta 2
+- Zap. valor de la carta 2
+- Bola de nieve. valor de la carta 2
+- Barserker. valor de la carta 2
+- Arqueras. valor de la carta 3
+- Flechas. valor de la carta 3
+- Caballero. valor de la carta 3
+- Esbirros. valor de la carta 3
+- Cañón. valor de la carta 3
+- Pandilla de Duendes. valor de la carta 3
+- Barril de Esqueletos.
+- Lanzafuegos. valor de la carta 3
+- Paquete real. valor de la carta 3
+- Dragones Esqueletos. valor de la carta 4
+- Mortero. valor de la carta 4
+- Torre Tesla. valor de la carta 4
+- Barbaros. valor de la carta 5
+- Horda de Esbirros. valor de la carta 5
+- Pillos. valor de la carta 5
+- Gigante Noble. valor de la carta 6
+- Barbaros de Elite. valor de la carta 6
+- Reclutas Reales. valor de la carta 7
